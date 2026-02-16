@@ -1,0 +1,162 @@
+Loading CHB-MIT Interical and preictal dataset...
+ Shape of the Training data is (torch.Size([1534, 1024, 23]),), and Testing data is torch.Size([512, 1024, 23])
+Train Epoch: 1 [1000/1534 (62.50%)]	Loss: 0.85 	 Acc: 50.33
+
+Test set: Average loss: 0.004, Accuracy: 272/512 (53.12%)
+
+Train Epoch: 1, Train loss: 0.0280, Time taken: 12.8200, Train Accuracy: 51.6949, Test loss: 0.0041, Test Accuracy: 53.1250
+Train Epoch: 2 [1000/1534 (62.50%)]	Loss: 0.82 	 Acc: 55.75
+
+Test set: Average loss: 0.004, Accuracy: 280/512 (54.69%)
+
+Train Epoch: 2, Train loss: 0.0275, Time taken: 11.9592, Train Accuracy: 55.9974, Test loss: 0.0040, Test Accuracy: 54.6875
+Train Epoch: 3 [1000/1534 (62.50%)]	Loss: 0.81 	 Acc: 57.25
+
+Test set: Average loss: 0.004, Accuracy: 270/512 (52.73%)
+
+Train Epoch: 3, Train loss: 0.0272, Time taken: 11.7551, Train Accuracy: 57.0404, Test loss: 0.0041, Test Accuracy: 52.7344
+Train Epoch: 4 [1000/1534 (62.50%)]	Loss: 0.82 	 Acc: 56.00
+
+Test set: Average loss: 0.004, Accuracy: 282/512 (55.08%)
+
+Train Epoch: 4, Train loss: 0.0271, Time taken: 11.7744, Train Accuracy: 57.0404, Test loss: 0.0040, Test Accuracy: 55.0781
+Train Epoch: 5 [1000/1534 (62.50%)]	Loss: 0.80 	 Acc: 58.50
+
+Test set: Average loss: 0.004, Accuracy: 297/512 (58.01%)
+
+Train Epoch: 5, Train loss: 0.0266, Time taken: 11.7003, Train Accuracy: 58.4746, Test loss: 0.0040, Test Accuracy: 58.0078
+Train Epoch: 6 [1000/1534 (62.50%)]	Loss: 0.76 	 Acc: 63.33
+
+Test set: Average loss: 0.004, Accuracy: 302/512 (58.98%)
+
+Train Epoch: 6, Train loss: 0.0254, Time taken: 11.7147, Train Accuracy: 62.9726, Test loss: 0.0038, Test Accuracy: 58.9844
+Train Epoch: 7 [1000/1534 (62.50%)]	Loss: 0.73 	 Acc: 67.75
+
+Test set: Average loss: 0.004, Accuracy: 333/512 (65.04%)
+
+Train Epoch: 7, Train loss: 0.0238, Time taken: 11.7746, Train Accuracy: 67.9922, Test loss: 0.0038, Test Accuracy: 65.0391
+Train Epoch: 8 [1000/1534 (62.50%)]	Loss: 0.66 	 Acc: 71.33
+
+Test set: Average loss: 0.003, Accuracy: 347/512 (67.77%)
+
+Train Epoch: 8, Train loss: 0.0229, Time taken: 11.7083, Train Accuracy: 70.5997, Test loss: 0.0034, Test Accuracy: 67.7734
+Train Epoch: 9 [1000/1534 (62.50%)]	Loss: 0.65 	 Acc: 71.17
+
+Test set: Average loss: 0.003, Accuracy: 380/512 (74.22%)
+
+Train Epoch: 9, Train loss: 0.0213, Time taken: 11.9854, Train Accuracy: 71.9035, Test loss: 0.0030, Test Accuracy: 74.2188
+Train Epoch: 10 [1000/1534 (62.50%)]	Loss: 0.57 	 Acc: 75.50
+
+Test set: Average loss: 0.003, Accuracy: 397/512 (77.54%)
+
+Train Epoch: 10, Train loss: 0.0185, Time taken: 11.5443, Train Accuracy: 76.1408, Test loss: 0.0027, Test Accuracy: 77.5391
+Train Epoch: 11 [1000/1534 (62.50%)]	Loss: 0.48 	 Acc: 81.00
+
+Test set: Average loss: 0.003, Accuracy: 400/512 (78.12%)
+
+Train Epoch: 11, Train loss: 0.0170, Time taken: 12.0000, Train Accuracy: 79.7914, Test loss: 0.0028, Test Accuracy: 78.1250
+Train Epoch: 12 [1000/1534 (62.50%)]	Loss: 0.51 	 Acc: 81.42
+
+Test set: Average loss: 0.003, Accuracy: 402/512 (78.52%)
+
+Train Epoch: 12, Train loss: 0.0167, Time taken: 11.9396, Train Accuracy: 81.2907, Test loss: 0.0026, Test Accuracy: 78.5156
+Train Epoch: 13 [1000/1534 (62.50%)]	Loss: 0.46 	 Acc: 82.75
+
+Test set: Average loss: 0.003, Accuracy: 402/512 (78.52%)
+
+Train Epoch: 13, Train loss: 0.0164, Time taken: 12.3054, Train Accuracy: 81.4211, Test loss: 0.0027, Test Accuracy: 78.5156
+Train Epoch: 14 [1000/1534 (62.50%)]	Loss: 0.49 	 Acc: 80.33
+
+Test set: Average loss: 0.003, Accuracy: 403/512 (78.71%)
+
+Train Epoch: 14, Train loss: 0.0159, Time taken: 11.7029, Train Accuracy: 81.4863, Test loss: 0.0026, Test Accuracy: 78.7109
+Train Epoch: 15 [1000/1534 (62.50%)]	Loss: 0.46 	 Acc: 82.25
+
+Test set: Average loss: 0.003, Accuracy: 407/512 (79.49%)
+
+Train Epoch: 15, Train loss: 0.0157, Time taken: 11.7455, Train Accuracy: 82.3990, Test loss: 0.0025, Test Accuracy: 79.4922
+Train Epoch: 16 [1000/1534 (62.50%)]	Loss: 0.45 	 Acc: 82.92
+
+Test set: Average loss: 0.003, Accuracy: 402/512 (78.52%)
+
+Train Epoch: 16, Train loss: 0.0154, Time taken: 12.6297, Train Accuracy: 82.4641, Test loss: 0.0025, Test Accuracy: 78.5156
+Train Epoch: 17 [1000/1534 (62.50%)]	Loss: 0.47 	 Acc: 81.83
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 17, Train loss: 0.0152, Time taken: 11.7153, Train Accuracy: 82.5945, Test loss: 0.0024, Test Accuracy: 81.2500
+Train Epoch: 18 [1000/1534 (62.50%)]	Loss: 0.44 	 Acc: 83.33
+
+Test set: Average loss: 0.002, Accuracy: 413/512 (80.66%)
+
+Train Epoch: 18, Train loss: 0.0147, Time taken: 11.7515, Train Accuracy: 83.6375, Test loss: 0.0024, Test Accuracy: 80.6641
+Train Epoch: 19 [1000/1534 (62.50%)]	Loss: 0.43 	 Acc: 83.58
+
+Test set: Average loss: 0.002, Accuracy: 414/512 (80.86%)
+
+Train Epoch: 19, Train loss: 0.0143, Time taken: 11.7640, Train Accuracy: 83.9635, Test loss: 0.0024, Test Accuracy: 80.8594
+Train Epoch: 20 [1000/1534 (62.50%)]	Loss: 0.43 	 Acc: 84.42
+
+Test set: Average loss: 0.002, Accuracy: 418/512 (81.64%)
+
+Train Epoch: 20, Train loss: 0.0140, Time taken: 11.7142, Train Accuracy: 84.2243, Test loss: 0.0023, Test Accuracy: 81.6406
+Train Epoch: 21 [1000/1534 (62.50%)]	Loss: 0.40 	 Acc: 84.92
+
+Test set: Average loss: 0.002, Accuracy: 418/512 (81.64%)
+
+Train Epoch: 21, Train loss: 0.0137, Time taken: 11.8890, Train Accuracy: 84.8761, Test loss: 0.0023, Test Accuracy: 81.6406
+Train Epoch: 22 [1000/1534 (62.50%)]	Loss: 0.41 	 Acc: 85.33
+
+Test set: Average loss: 0.002, Accuracy: 419/512 (81.84%)
+
+Train Epoch: 22, Train loss: 0.0137, Time taken: 11.8082, Train Accuracy: 85.1369, Test loss: 0.0024, Test Accuracy: 81.8359
+Train Epoch: 23 [1000/1534 (62.50%)]	Loss: 0.42 	 Acc: 84.75
+
+Test set: Average loss: 0.002, Accuracy: 414/512 (80.86%)
+
+Train Epoch: 23, Train loss: 0.0137, Time taken: 11.5688, Train Accuracy: 85.1369, Test loss: 0.0024, Test Accuracy: 80.8594
+Train Epoch: 24 [1000/1534 (62.50%)]	Loss: 0.41 	 Acc: 85.00
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 24, Train loss: 0.0135, Time taken: 11.9366, Train Accuracy: 85.1369, Test loss: 0.0023, Test Accuracy: 81.2500
+Train Epoch: 25 [1000/1534 (62.50%)]	Loss: 0.40 	 Acc: 85.58
+
+Test set: Average loss: 0.002, Accuracy: 418/512 (81.64%)
+
+Train Epoch: 25, Train loss: 0.0136, Time taken: 11.7906, Train Accuracy: 85.1369, Test loss: 0.0023, Test Accuracy: 81.6406
+Train Epoch: 26 [1000/1534 (62.50%)]	Loss: 0.41 	 Acc: 85.58
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 26, Train loss: 0.0135, Time taken: 11.7124, Train Accuracy: 85.4628, Test loss: 0.0022, Test Accuracy: 81.2500
+Train Epoch: 27 [1000/1534 (62.50%)]	Loss: 0.42 	 Acc: 84.33
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 27, Train loss: 0.0134, Time taken: 11.9651, Train Accuracy: 85.2673, Test loss: 0.0023, Test Accuracy: 81.2500
+Train Epoch: 28 [1000/1534 (62.50%)]	Loss: 0.40 	 Acc: 85.50
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 28, Train loss: 0.0134, Time taken: 12.0361, Train Accuracy: 85.3977, Test loss: 0.0023, Test Accuracy: 81.2500
+Train Epoch: 29 [1000/1534 (62.50%)]	Loss: 0.42 	 Acc: 84.50
+
+Test set: Average loss: 0.002, Accuracy: 417/512 (81.45%)
+
+Train Epoch: 29, Train loss: 0.0134, Time taken: 11.8153, Train Accuracy: 85.3977, Test loss: 0.0023, Test Accuracy: 81.4453
+Train Epoch: 30 [1000/1534 (62.50%)]	Loss: 0.40 	 Acc: 86.25
+
+Test set: Average loss: 0.002, Accuracy: 416/512 (81.25%)
+
+Train Epoch: 30, Train loss: 0.0135, Time taken: 11.6773, Train Accuracy: 85.5932, Test loss: 0.0023, Test Accuracy: 81.2500
+Total Execution time for training: 356.2040174007416
+              precision    recall  f1-score   support
+
+         0.0     0.8099    0.8224    0.8161       259
+         1.0     0.8153    0.8024    0.8088       253
+
+    accuracy                         0.8125       512
+   macro avg     0.8126    0.8124    0.8124       512
+weighted avg     0.8125    0.8125    0.8125       512
+
